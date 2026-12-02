@@ -1,0 +1,1260 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tinh hoa Việt Nam</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --green: #173b2a;
+    --green2: #2e6846;
+    --gold: #d8b45e;
+    --cream: #fbf7eb;
+    --white: #fffefa;
+    --text: #26352a;
+    --muted: #6e796d;
+    --border: #e8e0ca;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+/* NAVIGATION */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(23,59,42,.96);
+    backdrop-filter: blur(12px);
+    color: white;
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 16px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* HERO */
+
+.hero {
+    background:
+        radial-gradient(circle at 85% 20%, #6c8950, transparent 30%),
+        linear-gradient(120deg, #143424, #326746 65%, #89975b);
+    color: white;
+    overflow: hidden;
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 75px 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.eyebrow {
+    display: inline-block;
+    padding: 9px 15px;
+    border: 1px solid #ffffff70;
+    border-radius: 30px;
+    color: #f4dda1;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 64px);
+    line-height: 1.15;
+    margin: 22px 0;
+}
+
+.hero h1 span {
+    color: #f0d27d;
+}
+
+.hero p {
+    color: #e3ecdf;
+    line-height: 1.9;
+    font-size: 14px;
+    max-width: 550px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 13px 21px;
+    border-radius: 30px;
+    border: none;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: #263a27;
+}
+
+.btn-gold:hover {
+    background: #f5dc98;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+    background: transparent;
+}
+
+.hero-image img {
+    width: 100%;
+    max-height: 570px;
+    object-fit: contain;
+    border-radius: 18px;
+    box-shadow: 0 25px 60px #0005;
+    transition: .4s;
+}
+
+.hero-image img:hover {
+    transform: scale(1.025) rotate(1deg);
+}
+
+/* GENERAL SECTIONS */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 25px;
+}
+
+section.content-section {
+    padding: 75px 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 35px;
+}
+
+.section-heading small {
+    color: #99752f;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(29px, 4vw, 43px);
+    color: var(--green);
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* FILTER */
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+}
+
+.filter-btn {
+    padding: 10px 17px;
+    border: 1px solid var(--border);
+    background: white;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--green);
+    color: white;
+    border-color: var(--green);
+}
+
+/* PRODUCT CARDS */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px #344b3010;
+    transition: .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 38px #344b3020;
+}
+
+.card-line {
+    height: 8px;
+    background: linear-gradient(90deg, var(--green2), var(--gold));
+}
+
+.card-content {
+    padding: 23px;
+}
+
+.card-icon {
+    font-size: 32px;
+}
+
+.card-location {
+    font-size: 10px;
+    font-weight: 800;
+    color: #99752f;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+
+.card-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: var(--green);
+    margin: 9px 0;
+}
+
+.card-content p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--muted);
+    margin-bottom: 17px;
+}
+
+.tag {
+    display: inline-block;
+    background: #edf2e7;
+    color: #45613e;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 700;
+    margin: 2px;
+}
+
+.detail-btn {
+    display: block;
+    border: none;
+    background: transparent;
+    color: var(--green2);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    margin-top: 17px;
+}
+
+.detail-btn:hover {
+    color: #b18a36;
+}
+
+/* INFORMATION */
+
+.info-box {
+    background: #eaf0e1;
+    border: 1px solid #dce5d1;
+    border-radius: 22px;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: center;
+}
+
+.info-box h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--green);
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.info-box p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.info-item {
+    background: white;
+    border-radius: 13px;
+    padding: 16px;
+}
+
+.info-item strong {
+    display: block;
+    color: var(--green);
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.info-item span {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+/* INFOGRAPHIC */
+
+.infographic-layout {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 25px;
+    align-items: center;
+}
+
+.infographic-note {
+    background: var(--green);
+    color: white;
+    padding: 28px;
+    border-radius: 20px;
+}
+
+.infographic-note h3 {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    margin-bottom: 13px;
+}
+
+.infographic-note p {
+    color: #dce8d9;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.infographic-note ul {
+    padding-left: 20px;
+    margin-top: 15px;
+    color: #f1d88f;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.infographic {
+    background: white;
+    padding: 10px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px #33482b1c;
+}
+
+.infographic img {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+
+/* QUIZ */
+
+.quiz {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 10px 30px #33482b0d;
+}
+
+.quiz h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--green);
+    font-size: 25px;
+}
+
+.quiz-progress {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.question {
+    font-weight: 700;
+    font-size: 14px;
+    margin: 23px 0 13px;
+}
+
+.answers {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.answer {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 13px;
+    text-align: left;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.answer:hover {
+    background: #f1f5e9;
+    border-color: var(--green);
+}
+
+.answer.correct {
+    background: #e4f2df;
+    border-color: #73a96a;
+}
+
+.answer.wrong {
+    background: #fbe9e2;
+    border-color: #d88b72;
+}
+
+.quiz-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.feedback {
+    color: var(--green2);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* MODAL */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: #07170fdd;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    width: min(100%, 550px);
+    padding: 30px;
+    border-radius: 20px;
+    position: relative;
+    animation: appear .25s ease;
+}
+
+.modal-content h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--green);
+    font-size: 27px;
+    margin-bottom: 13px;
+}
+
+.modal-content p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+.close {
+    position: absolute;
+    right: 15px;
+    top: 12px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 22px;
+    background: #edf2e7;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(.97);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* FOOTER */
+
+footer {
+    background: #132f22;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 65px;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 26px;
+}
+
+footer p {
+    color: #b7c8b5;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+    .hero-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+        max-width: 450px;
+        margin: auto;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .info-box,
+    .infographic-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width:560px) {
+    nav {
+        padding: 13px 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .hero-container {
+        padding: 45px 17px;
+    }
+
+    main {
+        padding: 0 15px;
+    }
+
+    section.content-section {
+        padding: 55px 0;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .answers {
+        grid-template-columns: 1fr;
+    }
+
+    .info-box {
+        padding: 20px;
+    }
+
+    .quiz {
+        padding: 20px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    * {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+    <div class="logo">TINH HOA <span>VIỆT NAM</span> ✦</div>
+
+    <div class="nav-links">
+        <a href="#sanvat">5 sản vật</a>
+        <a href="#chidan">Chỉ dẫn địa lý</a>
+        <a href="#khampha">Khám phá</a>
+    </div>
+</nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+<div class="hero-container">
+
+    <div>
+        <span class="eyebrow">
+            ✦ BẢN SẮC ĐỊA PHƯƠNG · GIÁ TRỊ VƯƠN XA
+        </span>
+
+        <h1>
+            Hương vị quê hương,<br>
+            <span>tinh hoa đất Việt</span>
+        </h1>
+
+        <p>
+            Khám phá năm sản vật đặc sắc gắn với vùng đất đã làm nên
+            tên tuổi của chúng: từ nước mắm Phú Quốc, vải thiều Lục Ngạn
+            đến chè Shan Tuyết, mật ong bạc hà và quế Yên Bái.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#sanvat" class="btn btn-gold">
+                Khám phá 5 sản vật ↓
+            </a>
+
+            <a href="#chidan" class="btn btn-outline">
+                Tìm hiểu chỉ dẫn địa lý
+            </a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="infographic.webp"
+             alt="5 sản vật Việt Nam có chỉ dẫn địa lý">
+    </div>
+
+</div>
+</section>
+
+<main>
+
+<!-- 5 SẢN VẬT -->
+
+<section class="content-section" id="sanvat">
+
+<div class="section-heading">
+    <small>Từ miền biển đến núi rừng</small>
+    <h2>5 sản vật – 5 câu chuyện vùng miền</h2>
+    <p>
+        Mỗi sản vật mang hương vị riêng, được tạo nên từ điều kiện
+        tự nhiên, kinh nghiệm sản xuất và văn hóa địa phương.
+    </p>
+</div>
+
+<div class="filters">
+    <button class="filter-btn active" data-filter="all">Tất cả</button>
+    <button class="filter-btn" data-filter="bien">Miền biển</button>
+    <button class="filter-btn" data-filter="trai">Trái cây & nông sản</button>
+    <button class="filter-btn" data-filter="doi">Miền núi</button>
+</div>
+
+<div class="product-grid">
+
+    <article class="product-card" data-type="bien">
+        <div class="card-line"></div>
+        <div class="card-content">
+            <div class="card-icon">🧂</div>
+            <div class="card-location">Phú Quốc · Kiên Giang</div>
+            <h3>Nước mắm Phú Quốc</h3>
+            <p>
+                Nổi tiếng với màu cánh gián tự nhiên, hương thơm
+                đặc trưng và vị đậm đà. Nghề làm nước mắm gắn bó
+                lâu đời với đời sống cư dân đảo.
+            </p>
+            <span class="tag">Nghề truyền thống</span>
+            <span class="tag">Chỉ dẫn địa lý</span>
+            <button class="detail-btn" data-id="0">
+                Khám phá câu chuyện →
+            </button>
+        </div>
+    </article>
+
+    <article class="product-card" data-type="trai">
+        <div class="card-line"></div>
+        <div class="card-content">
+            <div class="card-icon">🍈</div>
+            <div class="card-location">Lục Ngạn · Bắc Giang</div>
+            <h3>Vải thiều Lục Ngạn</h3>
+            <p>
+                Quả vải có cùi dày, mọng nước, vị ngọt thơm.
+                Mùa vải chín tạo nên nét đặc trưng cho vùng
+                đồi cây ăn quả Lục Ngạn.
+            </p>
+            <span class="tag">Nông sản đặc sản</span>
+            <span class="tag">Vùng trồng nổi tiếng</span>
+            <button class="detail-btn" data-id="1">
+                Khám phá câu chuyện →
+            </button>
+        </div>
+    </article>
+
+    <article class="product-card" data-type="doi">
+        <div class="card-line"></div>
+        <div class="card-content">
+            <div class="card-icon">🍵</div>
+            <div class="card-location">Mộc Châu · Sơn La</div>
+            <h3>Chè Shan Tuyết Mộc Châu</h3>
+            <p>
+                Được trồng ở vùng cao có khí hậu mát mẻ.
+                Chè mang hương thơm dịu, vị đậm và gắn với
+                kinh nghiệm canh tác địa phương.
+            </p>
+            <span class="tag">Cây chè vùng cao</span>
+            <span class="tag">Đặc sản miền núi</span>
+            <button class="detail-btn" data-id="2">
+                Khám phá câu chuyện →
+            </button>
+        </div>
+    </article>
+
+    <article class="product-card" data-type="doi">
+        <div class="card-line"></div>
+        <div class="card-content">
+            <div class="card-icon">🍯</div>
+            <div class="card-location">Hà Giang</div>
+            <h3>Mật ong bạc hà</h3>
+            <p>
+                Loại mật ong gắn với mùa hoa bạc hà ở cao nguyên đá.
+                Sản phẩm có màu sắc và hương vị riêng, tạo sinh kế
+                cho người dân vùng núi.
+            </p>
+            <span class="tag">Theo mùa hoa bạc hà</span>
+            <span class="tag">Sản vật vùng cao</span>
+            <button class="detail-btn" data-id="3">
+                Khám phá câu chuyện →
+            </button>
+        </div>
+    </article>
+
+    <article class="product-card" data-type="doi">
+        <div class="card-line"></div>
+        <div class="card-content">
+            <div class="card-icon">🌿</div>
+            <div class="card-location">Yên Bái</div>
+            <h3>Quế Yên Bái</h3>
+            <p>
+                Vỏ quế có hương thơm đặc trưng, được sử dụng
+                trong ẩm thực và nhiều sản phẩm truyền thống.
+                Cây quế gắn với sinh kế của người dân.
+            </p>
+            <span class="tag">Cây lâm nghiệp</span>
+            <span class="tag">Giá trị kinh tế</span>
+            <button class="detail-btn" data-id="4">
+                Khám phá câu chuyện →
+            </button>
+        </div>
+    </article>
+
+</div>
+</section>
+
+<!-- CHỈ DẪN ĐỊA LÝ -->
+
+<section class="content-section" id="chidan">
+
+<div class="section-heading">
+    <small>Bảo vệ danh tiếng địa phương</small>
+    <h2>Chỉ dẫn địa lý là gì?</h2>
+    <p>
+        Chỉ dẫn địa lý giúp nhận biết sản phẩm có nguồn gốc từ
+        một khu vực cụ thể và có chất lượng, danh tiếng hoặc
+        đặc tính gắn với khu vực đó.
+    </p>
+</div>
+
+<div class="info-box">
+
+    <div>
+        <h3>Một dấu hiệu – nhiều giá trị</h3>
+        <p>
+            Chỉ dẫn địa lý góp phần gìn giữ tri thức bản địa,
+            bảo vệ uy tín sản phẩm và hỗ trợ phát triển
+            kinh tế địa phương.
+        </p>
+    </div>
+
+    <div class="info-grid">
+
+        <div class="info-item">
+            <strong>📍 Nguồn gốc rõ ràng</strong>
+            <span>
+                Cho biết sản phẩm gắn với vùng địa lý xác định.
+            </span>
+        </div>
+
+        <div class="info-item">
+            <strong>🛡️ Bảo vệ danh tiếng</strong>
+            <span>
+                Hạn chế việc sử dụng tên gọi sai nguồn gốc.
+            </span>
+        </div>
+
+        <div class="info-item">
+            <strong>🌱 Gìn giữ bản sắc</strong>
+            <span>
+                Khuyến khích bảo tồn nghề và tri thức địa phương.
+            </span>
+        </div>
+
+        <div class="info-item">
+            <strong>📈 Tăng giá trị</strong>
+            <span>
+                Góp phần nâng cao uy tín và cơ hội tiếp cận thị trường.
+            </span>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- INFOGRAPHIC -->
+
+<section class="content-section" id="khampha">
+
+<div class="section-heading">
+    <small>Nhìn lại hành trình</small>
+    <h2>Bản đồ sản vật qua hình ảnh</h2>
+    <p>
+        Infographic tổng hợp năm sản vật cùng những thông tin
+        nổi bật về vùng địa lý, điểm mạnh và thách thức.
+    </p>
+</div>
+
+<div class="infographic-layout">
+
+    <div class="infographic-note">
+        <h3>Từ địa phương vươn ra thế giới</h3>
+
+        <p>
+            Mỗi sản vật là đại diện cho tài nguyên, văn hóa
+            và công sức của người dân nơi đó. Phát triển
+            bền vững cần đi cùng chất lượng và gìn giữ nguồn gốc.
+        </p>
+
+        <ul>
+            <li>Quản lý chất lượng đồng bộ</li>
+            <li>Nhận diện và bảo vệ nhãn hiệu</li>
+            <li>Quảng bá sản phẩm có trách nhiệm</li>
+            <li>Kết hợp du lịch và trải nghiệm địa phương</li>
+        </ul>
+    </div>
+
+    <div class="infographic">
+        <img src="infographic.webp"
+             alt="Infographic 5 sản vật Việt Nam">
+    </div>
+
+</div>
+</section>
+
+<!-- QUIZ -->
+
+<section class="content-section">
+
+<div class="section-heading">
+    <small>Thử tài ghi nhớ</small>
+    <h2>Bạn nhớ được bao nhiêu?</h2>
+    <p>
+        Trả lời ba câu hỏi về các sản vật vừa khám phá.
+    </p>
+</div>
+
+<div class="quiz">
+
+    <h3>Mini Quiz 🌿</h3>
+
+    <div class="quiz-progress" id="progress">
+        Câu 1 / 3
+    </div>
+
+    <div class="question" id="question"></div>
+
+    <div class="answers" id="answers"></div>
+
+    <div class="quiz-footer">
+        <span class="feedback" id="feedback"></span>
+        <button class="btn btn-gold" id="next" disabled>
+            Câu tiếp theo →
+        </button>
+    </div>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+    <h2>Tinh hoa Việt Nam</h2>
+    <p>
+        Trân trọng sản vật địa phương · Gìn giữ bản sắc · Lan tỏa giá trị Việt
+    </p>
+    <p>© 2026 · Website khám phá sản vật Việt Nam</p>
+</footer>
+
+<!-- MODAL -->
+
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <button class="close" id="close">×</button>
+        <h3 id="modalTitle"></h3>
+        <p id="modalText"></p>
+    </div>
+</div>
+
+<script>
+
+/* THÔNG TIN CHI TIẾT */
+
+const details = [
+
+    [
+        "Nước mắm Phú Quốc",
+        "Phú Quốc có truyền thống làm nước mắm lâu đời. Sản phẩm nổi bật nhờ nguồn cá cơm, quy trình ủ chượp và kinh nghiệm được truyền qua nhiều thế hệ. Bảo vệ tên gọi giúp người tiêu dùng nhận diện sản phẩm đúng nguồn gốc."
+    ],
+
+    [
+        "Vải thiều Lục Ngạn",
+        "Lục Ngạn thuộc Bắc Giang, được biết đến với những vườn vải rộng lớn. Điều kiện tự nhiên và kinh nghiệm canh tác góp phần tạo nên quả vải có cùi dày, vị ngọt và hương thơm."
+    ],
+
+    [
+        "Chè Shan Tuyết Mộc Châu",
+        "Mộc Châu là vùng cao nguyên có khí hậu mát mẻ, phù hợp với cây chè. Chè Shan Tuyết gắn với cảnh quan đồi chè và hoạt động sản xuất nông nghiệp của người dân Sơn La."
+    ],
+
+    [
+        "Mật ong bạc hà Hà Giang",
+        "Mật ong bạc hà gắn với mùa hoa bạc hà trên cao nguyên đá Hà Giang. Sản phẩm mang đặc trưng của hệ thực vật và điều kiện tự nhiên nơi đây, đồng thời tạo thêm nguồn thu cho người dân."
+    ],
+
+    [
+        "Quế Yên Bái",
+        "Quế là cây trồng có vai trò kinh tế quan trọng tại Yên Bái. Vỏ quế có hương thơm đặc trưng, được dùng trong chế biến thực phẩm và nhiều sản phẩm khác. Phát triển bền vững cần gắn với chất lượng và bảo vệ vùng nguyên liệu."
+    ]
+
+];
+
+/* MỞ MODAL */
+
+document.querySelectorAll(".detail-btn").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        const item = details[Number(button.dataset.id)];
+
+        document.getElementById("modalTitle").textContent = item[0];
+        document.getElementById("modalText").textContent = item[1];
+
+        document.getElementById("modal").classList.add("show");
+
+    });
+
+});
+
+/* ĐÓNG MODAL */
+
+function closeModal() {
+    document.getElementById("modal").classList.remove("show");
+}
+
+document.getElementById("close").addEventListener("click", closeModal);
+
+document.getElementById("modal").addEventListener("click", event => {
+
+    if (event.target.id === "modal") {
+        closeModal();
+    }
+
+});
+
+document.addEventListener("keydown", event => {
+
+    if (event.key === "Escape") {
+        closeModal();
+    }
+
+});
+
+/* BỘ LỌC SẢN PHẨM */
+
+document.querySelectorAll(".filter-btn").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        document.querySelectorAll(".filter-btn").forEach(item => {
+            item.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        const filter = button.dataset.filter;
+
+        document.querySelectorAll(".product-card").forEach(card => {
+
+            if (filter === "all" || card.dataset.type === filter) {
+                card.style.display = "block";
+            } else {
+                card.style.display = "none";
+            }
+
+        });
+
+    });
+
+});
+
+/* TRÒ CHƠI TRẮC NGHIỆM */
+
+const questions = [
+
+    {
+        question: "Nước mắm Phú Quốc gắn với địa phương nào?",
+        answers: ["Kiên Giang", "Bắc Giang", "Yên Bái", "Sơn La"],
+        correct: 0
+    },
+
+    {
+        question: "Sản vật nào gắn với mùa hoa bạc hà ở Hà Giang?",
+        answers: ["Quế", "Mật ong bạc hà", "Vải thiều", "Chè Shan Tuyết"],
+        correct: 1
+    },
+
+    {
+        question: "Quế Yên Bái nổi bật nhờ đặc điểm nào?",
+        answers: ["Vị chua", "Màu xanh", "Hương thơm đặc trưng", "Vị mặn"],
+        correct: 2
+    }
+
+];
+
+let currentQuestion = 0;
+let score = 0;
+let answered = false;
+let finished = false;
+
+const questionElement = document.getElementById("question");
+const answersElement = document.getElementById("answers");
+const feedbackElement = document.getElementById("feedback");
+const progressElement = document.getElementById("progress");
+const nextButton = document.getElementById("next");
+
+/* HIỂN THỊ CÂU HỎI */
+
+function showQuestion() {
+
+    answered = false;
+    finished = false;
+
+    const question = questions[currentQuestion];
+
+    progressElement.textContent =
+        `Câu ${currentQuestion + 1} / ${questions.length} · Điểm: ${score}`;
+
+    questionElement.textContent = question.question;
+
+    feedbackElement.textContent = "";
+
+    nextButton.disabled = true;
+
+    nextButton.textContent =
+        currentQuestion === questions.length - 1
+        ? "Xem kết quả"
+        : "Câu tiếp theo →";
+
+    answersElement.innerHTML = "";
+
+    question.answers.forEach((answer, index) => {
+
+        const button = document.createElement("button");
+
+        button.className = "answer";
+        button.textContent = answer;
+
+        button.addEventListener("click", () => {
+
+            if (answered) return;
+
+            answered = true;
+
+            if (index === question.correct) {
+
+                score++;
+
+                button.classList.add("correct");
+
+                feedbackElement.textContent = "Chính xác! 🌟";
+
+            } else {
+
+                button.classList.add("wrong");
+
+                answersElement.children[
+                    question.correct
+                ].classList.add("correct");
+
+                feedbackElement.textContent =
+                    "Chưa đúng! Đáp án đúng đã được đánh dấu.";
+
+            }
+
+            nextButton.disabled = false;
+
+        });
+
+        answersElement.appendChild(button);
+
+    });
+
+}
+
+/* CHUYỂN CÂU HỎI */
+
+nextButton.addEventListener("click", () => {
+
+    if (finished) {
+
+        currentQuestion = 0;
+        score = 0;
+
+        showQuestion();
+
+        return;
+
+    }
+
+    if (!answered) return;
+
+    if (currentQuestion < questions.length - 1) {
+
+        currentQuestion++;
+
+        showQuestion();
+
+    } else {
+
+        finished = true;
+
+        progressElement.textContent = "Hoàn thành";
+
+        questionElement.textContent =
+            `Bạn trả lời đúng ${score}/${questions.length} câu!`;
+
+        answersElement.innerHTML = "";
+
+        feedbackElement.textContent =
+            score === 3
+            ? "Tuyệt vời! Bạn đã nhớ rất tốt. 🎉"
+            : "Cảm ơn bạn đã tham gia khám phá!";
+
+        nextButton.textContent = "Chơi lại";
+
+        nextButton.disabled = false;
+
+    }
+
+});
+
+/* KHỞI ĐỘNG */
+
+showQuestion();
+
+</script>
+
+</body>
+</html>
